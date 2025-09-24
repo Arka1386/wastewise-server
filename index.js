@@ -7,7 +7,7 @@ app.use(cors());
 app.use(express.json());
 
 // --- 1. MONGODB CONNECTION ---
-const mongoURI = "mongodb+srv://user_1:Heiqi3m5JPgghCZC@cluster0.nrcs4kw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"; // Make sure your connection string is here!
+const mongoURI = "mongodb+srv://user_1:Heiqi3m5JPgghCZC@cluster0.nrcs4kw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"; 
 mongoose.connect(mongoURI)
   .then(() => console.log('Successfully connected to MongoDB!'))
   .catch(err => console.error('Could not connect to MongoDB:', err));
